@@ -173,4 +173,5 @@ scripts/scrape-patches.js, scripts/patch-notes.js   Game updates feed (data/game
 data/                  Generated game data (game-data.json for CLI, game-data.js for UI), changelog.js
 data/damage/           Compact agent-oriented damage views (formulas, constants, slim weapons); `npm run damage-data`
 examples/, test/       Sample builds, wiki-based tests
+.cursor/skills/        Cursor Agent Skills for calculator UX and Warframe-toned web design
 ```
