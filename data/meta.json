@@ -1,15 +1,15 @@
 {
- "builtAt": "2026-10-26T16:18:09.931Z",
- "dataVersion": "1.1276.36",
+ "builtAt": "2026-11-30T22:47:13.626Z",
+ "dataVersion": "1.1276.52",
  "gameBuild": {
-  "latestHotfix": "44.1.3",
+  "latestHotfix": "44.1.4",
   "latestUpdate": {
    "number": "44.1.0",
    "name": "Iceblade of Narin: The Icebind",
    "date": "Oct 7, 2026"
   },
   "source": "https://www.warframe.com/en/patch-notes",
-  "checkedAt": "2026-10-26T16:10:57.297Z"
+  "checkedAt": "2026-11-30T22:41:37.093Z"
  },
  "scenario": {
   "unit": "Heavy Gunner",
