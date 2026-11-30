@@ -1,14 +1,14 @@
 {
- "scrapedAt": "2026-10-26T16:10:57.623Z",
+ "scrapedAt": "2026-11-30T01:54:19.881Z",
  "build": {
-  "latestHotfix": "44.1.3",
+  "latestHotfix": "44.1.4",
   "latestUpdate": {
    "number": "44.1.0",
    "name": "Iceblade of Narin: The Icebind",
    "date": "Oct 7, 2026"
   },
   "source": "https://www.warframe.com/en/patch-notes",
-  "checkedAt": "2026-10-26T16:10:57.297Z"
+  "checkedAt": "2026-11-30T01:54:19.643Z"
  },
  "incarnon": {
   "weapons": [
@@ -590,7 +590,7 @@
      "Bo Prime"
     ],
     "source": "https://wiki.warframe.com/w/Bo_Incarnon_Genesis",
-    "lastEdited": "2026-07-05T21:39:11Z",
+    "lastEdited": "2026-11-13T10:45:42Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -626,7 +626,7 @@
          "Mk1-Bo": "X = 90",
          "Bo Prime": "X = 34"
         },
-        "notes": ""
+        "notes": "Parry Angle bonus is not affected by the percentage increase from Riven Mods."
        },
        {
         "name": "Swordsman's Flourish",
@@ -960,7 +960,7 @@
      "Braton Prime"
     ],
     "source": "https://wiki.warframe.com/w/Braton_Incarnon_Genesis",
-    "lastEdited": "2026-10-04T03:44:43Z",
+    "lastEdited": "2026-11-16T18:58:41Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -1071,7 +1071,7 @@
          "Braton Vandal": "X = 3.0x",
          "Braton Prime": "X = 3.0x"
         },
-        "notes": "The critical damage increase is added as base critical damage and will be affected by mods. | Condition is affected by the critical chance increase effect of Puncture status,Galvanized Scope or Primary Acuity."
+        "notes": "The critical damage increase is added as base critical damage and will be affected by mods. | Condition is affected by the critical chance increase effects such as Covenant, Puncture status, Galvanized Scope and Primary Acuity."
        },
        {
         "name": "Survivor's Edge",
@@ -1759,7 +1759,7 @@
      "Destreza Prime"
     ],
     "source": "https://wiki.warframe.com/w/Destreza_Incarnon_Genesis",
-    "lastEdited": "2026-10-17T22:29:41Z",
+    "lastEdited": "2026-10-28T22:18:52Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -1794,7 +1794,7 @@
          "Destreza": "X = 50",
          "Destreza Prime": "X = 40"
         },
-        "notes": "Heavy Attack Wind Up Speed bonus is additive to other sources of Heavy Attack Wind Up Speed such as Killing Blow. | Bonus base damage is not applied to spectral rapiers."
+        "notes": "Heavy Attack Wind Up Speed bonus is additive to other sources of Heavy Attack Wind Up Speed such as Killing Blow. | Bonus base damage is not applied to the melee or the spectral rapiers."
        },
        {
         "name": "Piercing Stature",
@@ -1806,7 +1806,7 @@
          "Destreza": "X = 50",
          "Destreza Prime": "X = 40"
         },
-        "notes": "Status Chance bonus is additive to other sources of Status Chance such as Melee Prowess and Weeping Wounds. | Stacks have independent timers, and the oldest one is replaced when a Puncture proc occurs while at 5 stacks. | Bonus base damage is not applied to spectral rapiers."
+        "notes": "Status Chance bonus is additive to other sources of Status Chance such as Melee Prowess and Weeping Wounds. | Stacks have independent timers, and the oldest one is replaced when a Puncture proc occurs while at 5 stacks. | Bonus base damage is not applied to the melee or the spectral rapiers."
        }
       ],
       "challengeAfter": "Activate this weapon's Incarnon form 6 times in a mission"
@@ -1989,7 +1989,7 @@
      "Dual Ichor"
     ],
     "source": "https://wiki.warframe.com/w/Dual_Ichor_Incarnon_Genesis",
-    "lastEdited": "2026-09-24T03:07:17Z",
+    "lastEdited": "2026-11-18T09:09:31Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -2000,7 +2000,7 @@
          "Kills create a Toxin Damage field",
          "+100% Melee Damage",
          "+20% Sprint Speed",
-         "+20% to Bullet Jump"
+         "+20% to Parkour Velocity"
         ],
         "values": {},
         "notes": "Fields do 350 Toxin damage (increased to 440 by EVO2) and last for 7 seconds. | Fields will be created by any kills made Dual Ichor's attacks or status damage, both from the weapon itself and from other fields that have been created. This allows for fields to create other fields in a loop so long as they continue getting kills before disappearing. | Fields have 0% Critical Chance, 1x Critical Damage, 4m range and 50% Status Chance. | Critical Chance cannot be increased, even with flat buffs like Arcane Avenger, Cat's Eye, or Wrathful Advance, or enemy debuffs like Shadow Haze. | Range is not a"
@@ -2202,7 +2202,7 @@
      "Felarx"
     ],
     "source": "https://wiki.warframe.com/w/Felarx",
-    "lastEdited": "2026-10-08T10:09:27Z",
+    "lastEdited": "2026-11-08T02:45:04Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -2942,7 +2942,7 @@
      "Innodem"
     ],
     "source": "https://wiki.warframe.com/w/Innodem",
-    "lastEdited": "2026-10-17T02:29:03Z",
+    "lastEdited": "2026-11-14T16:46:11Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -2973,7 +2973,7 @@
        {
         "name": "Bladed Harmony",
         "text": [
-         "+20% Attack Speed"
+         "+25% Attack Speed"
         ],
         "values": {},
         "notes": ""
@@ -3202,7 +3202,7 @@
      "Laetum"
     ],
     "source": "https://wiki.warframe.com/w/Laetum",
-    "lastEdited": "2026-10-08T10:10:36Z",
+    "lastEdited": "2026-11-29T17:41:56Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -3936,7 +3936,7 @@
      "Nami Solo"
     ],
     "source": "https://wiki.warframe.com/w/Nami_Solo_Incarnon_Genesis",
-    "lastEdited": "2026-10-17T06:30:35Z",
+    "lastEdited": "2026-10-27T12:37:05Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -4047,7 +4047,7 @@
      "Prisma Obex"
     ],
     "source": "https://wiki.warframe.com/w/Obex_Incarnon_Genesis",
-    "lastEdited": "2026-08-25T17:23:18Z",
+    "lastEdited": "2026-10-28T22:27:13Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -4078,7 +4078,7 @@
          "Obex": "X = 50",
          "Prisma Obex": "X = 10"
         },
-        "notes": ""
+        "notes": "Bonus base damage does not function."
        },
        {
         "name": "Armored Finisher",
@@ -4090,7 +4090,7 @@
          "Obex": "x = 50",
          "Prisma Obex": "X = 10"
         },
-        "notes": "Finisher Damage bonus is additive to other sources of Finisher Damage such as Finishing Touch."
+        "notes": "Bonus base damage does not function. | Finisher Damage bonus is additive to other sources of Finisher Damage such as Finishing Touch."
        }
       ],
       "challengeAfter": "Activate this weapon's Incarnon Form 6 times in a mission."
@@ -4169,7 +4169,7 @@
      "Okina Prime"
     ],
     "source": "https://wiki.warframe.com/w/Okina_Incarnon_Genesis",
-    "lastEdited": "2026-10-20T16:07:35Z",
+    "lastEdited": "2026-11-11T04:30:18Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -4212,7 +4212,7 @@
          "Okina": "X = 60 Y = 8%",
          "Okina Prime": "X = 20 Y = 6%"
         },
-        "notes": "style=\"text-align:center | -"
+        "notes": "style=\"text-align:center | | When the Status Damage buff expires, one stack is lost and the buff duration resets."
        }
       ],
       "challengeAfter": "Activate this weapon's Incarnon form 6 times in a mission"
@@ -4550,7 +4550,7 @@
      "Phenmor"
     ],
     "source": "https://wiki.warframe.com/w/Phenmor",
-    "lastEdited": "2026-10-08T10:11:09Z",
+    "lastEdited": "2026-11-04T17:09:16Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -4833,7 +4833,7 @@
      "Ruvox"
     ],
     "source": "https://wiki.warframe.com/w/Ruvox",
-    "lastEdited": "2026-10-08T10:15:04Z",
+    "lastEdited": "2026-11-25T06:27:26Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -5086,7 +5086,7 @@
      "Sicarus Prime"
     ],
     "source": "https://wiki.warframe.com/w/Sicarus_Incarnon_Genesis",
-    "lastEdited": "2026-09-29T21:54:59Z",
+    "lastEdited": "2026-10-27T12:52:27Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -5118,7 +5118,7 @@
        {
         "name": "King's Gambit",
         "text": [
-         "Increase Base Damage by +X (Sicarus) / +X (Prime)",
+         "Increase Base Damage by +X.",
          "x0 Critical Chance on Bodyshots, +150% Critical Chance on Weakpoint Hits."
         ],
         "values": {
@@ -6063,7 +6063,7 @@
      "Vasto Prime"
     ],
     "source": "https://wiki.warframe.com/w/Vasto_Incarnon_Genesis",
-    "lastEdited": "2026-10-22T19:49:47Z",
+    "lastEdited": "2026-10-27T21:09:45Z",
     "tiers": {
      "EVO1": {
       "perks": [
