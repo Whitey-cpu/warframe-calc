@@ -2,7 +2,7 @@
  "source": "https://www.warframe.com/en/patch-notes",
  "note": "Parsed from the official Warframe patch notes. TL;DR = DE section headings plus item counts; mentions = names from the calculator data found in the notes.",
  "parser": 2,
- "checkedAt": "2026-10-28T18:29:46.080Z",
+ "checkedAt": "2026-11-30T01:54:32.136Z",
  "releases": [
   {
    "slug": "44-1-4",
@@ -236,11 +236,6 @@
      "n": 2
     },
     {
-     "name": "Corufell",
-     "kind": "Weapon",
-     "n": 2
-    },
-    {
      "name": "Cyte-09",
      "kind": "Warframe",
      "n": 2
@@ -267,6 +262,11 @@
     },
     {
      "name": "Kunai",
+     "kind": "Weapon",
+     "n": 2
+    },
+    {
+     "name": "Magnus Prime",
      "kind": "Weapon",
      "n": 2
     }

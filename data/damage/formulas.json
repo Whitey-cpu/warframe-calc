@@ -1,7 +1,7 @@
 {
   "meta": {
     "purpose": "Damage-calc formulas only. Every entry cites a wiki/DE source. Engine: src/engine.js.",
-    "gameDataVersion": "1.1276.36",
+    "gameDataVersion": "1.1276.52",
     "sources": {
       "damageCalc": "https://wiki.warframe.com/w/Damage_calculation",
       "quantization": "https://wiki.warframe.com/w/Quantization",
