@@ -1,6 +1,6 @@
 {
- "builtAt": "2026-11-30T22:47:13.626Z",
- "dataVersion": "1.1276.52",
+ "builtAt": "2026-12-07T23:04:24.814Z",
+ "dataVersion": "1.1276.54",
  "gameBuild": {
   "latestHotfix": "44.1.4",
   "latestUpdate": {
@@ -9,7 +9,7 @@
    "date": "Oct 7, 2026"
   },
   "source": "https://www.warframe.com/en/patch-notes",
-  "checkedAt": "2026-11-30T22:41:37.093Z"
+  "checkedAt": "2026-12-07T22:58:52.621Z"
  },
  "scenario": {
   "unit": "Heavy Gunner",
