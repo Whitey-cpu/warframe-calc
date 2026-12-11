@@ -2,8 +2,426 @@
  "source": "https://www.warframe.com/en/patch-notes",
  "note": "Parsed from the official Warframe patch notes. TL;DR = DE section headings plus item counts; mentions = names from the calculator data found in the notes.",
  "parser": 2,
- "checkedAt": "2026-12-10T03:39:25.421Z",
+ "checkedAt": "2026-12-11T11:09:15.951Z",
  "releases": [
+  {
+   "slug": "45-0-2",
+   "version": "45.0.2",
+   "kind": "hotfix",
+   "title": "Tau: Hotfix 45.0.2",
+   "url": "https://www.warframe.com/en/patch-notes/pc/45-0-2",
+   "forum": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502/",
+   "date": "2026-12-10",
+   "dateSource": "patch notes",
+   "tldr": "Tau; Tau Quest; General Perita; General Fornax. 104 fixes, 15 other changes.",
+   "fixes": 104,
+   "changes": 15,
+   "highlights": [
+    "Tau",
+    "Tau Quest",
+    "General Perita",
+    "General Fornax",
+    "Jelrin & Zoff",
+    "Portau",
+    "Miscellaneous Script Errors"
+   ],
+   "mentions": [
+    {
+     "name": "Voruna",
+     "kind": "Warframe",
+     "n": 3
+    },
+    {
+     "name": "Dagath",
+     "kind": "Warframe",
+     "n": 2
+    },
+    {
+     "name": "Limbo",
+     "kind": "Warframe",
+     "n": 2
+    },
+    {
+     "name": "Ash",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
+     "name": "Equinox",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
+     "name": "Gauss",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
+     "name": "Loki Prime",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
+     "name": "Narin",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
+     "name": "Nekros",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
+     "name": "Nidus",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
+     "name": "Protea",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
+     "name": "Ravage",
+     "kind": "Mod",
+     "n": 1
+    },
+    {
+     "name": "Titania",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
+     "name": "Vadarya Prime",
+     "kind": "Weapon",
+     "n": 1
+    }
+   ],
+   "parts": [
+    {
+     "title": "Tau: Hotfix 45.0.2",
+     "sections": [
+      {
+       "title": "Changes",
+       "items": []
+      },
+      {
+       "title": "Tau Changes",
+       "items": [
+        "Significantly reduced red flashing lightning VFX in Fornax as it was causing photosensitivity issues.",
+        {
+         "t": "Players can now also adjust the intensity of this VFX using the Visual Effects Intensity slider in their settings.",
+         "d": 1
+        },
+        "Improved enemy spawn density in Sandstorm Survival missions.",
+        "Updated the Ancient Thumper's drop table to increase the rarity of dropped Rare Specimens.",
+        {
+         "t": "Steel Path now guarantees the Vespidae Lashalus upon defeat.",
+         "d": 1
+        },
+        "Player cameras are now turned towards the bounty portal when accepting a bounty from Larynde.",
+        "The Tau input on Navigation now defaults to Tau Navigation instead of the Dark Refractory once players have finished the Tau quest.",
+        {
+         "t": "We made this change to address player confusion since the button (in the top right corner) to swap to the Tau System from the Dark Refractory screen was not very obvious. As a reminder, if you wish to swap between Tau and the Dark Refractory, you can do so using this button seen in the screenshot:",
+         "d": 1
+        },
+        "Improved the legibility of a certain console in a Perita tile.",
+        "Added a tutorial screen for the first time a player entered a Nightwalk.",
+        "Made minor polish improvements to The Ringway HUD.",
+        "Made minor polish improvements to The Fornax Informer System."
+       ]
+      },
+      {
+       "title": "General Changes",
+       "items": [
+        "Significantly increased the SFX of Chat Notifications.",
+        {
+         "t": "Chat Notifications were notoriously quiet, causing some players to reduce the volume of other sounds to hear them. Now, players have a much wider range of volume so they can customize their volume mix to their taste.",
+         "d": 1
+        },
+        "Replaced the Meso V20 Relic with the new Meso V21 Relic in all drop sources.",
+        {
+         "t": "Meso V20 included a rare component (the Vadarya Prime Blueprint) in the common reward slot, making the rewards more valuable than intended. Instead of retroactively changing this Relic, we've retired it from our droptables, and replaced it with the new Meso V21 Relic which fixes the issue. If you acquired any Meso V20 Relics, you can keep them!",
+         "d": 1
+        },
+        "Renamed some of the new Caustic Mods to prevent confusion, as they shared terms with unrelated Mods.",
+        {
+         "t": "Caustic Trigger (Rifle) is now Caustic Induction",
+         "d": 1
+        },
+        {
+         "t": "Caustic Ravage (Shotgun) is now Caustic Ruinate",
+         "d": 1
+        },
+        {
+         "t": "Caustic Scope (Pistol) is now Caustic Fortuity",
+         "d": 1
+        },
+        {
+         "t": "Caustic Reach (Melee) is now Caustic Span",
+         "d": 1
+        },
+        {
+         "t": "Caustic Furor (Claws) is now Caustic Bloodlust",
+         "d": 1
+        },
+        {
+         "t": "Caustic Edge (Archmelee) is now Caustic Severity",
+         "d": 1
+        },
+        {
+         "t": "Caustic Ammo Chain (Archgun) is now Caustic Barillet",
+         "d": 1
+        },
+        "Removed the Dabormu from Conclave."
+       ]
+      },
+      {
+       "title": "Top Fixes",
+       "items": [
+        "Hotdropped a fix for rare edge case of accounts who could not start the Tau Quest due to not receiving the Quest key after completing Eris Mortem.",
+        "Fixed not being able to complete The War Within quest.",
+        "Fixed the Drifter being unable to parry attacks in Duviri.",
+        {
+         "t": "This should allow players who were stuck in the Duviri Paradox quest to now progress!",
+         "d": 1
+        },
+        "Fornax Specific:",
+        {
+         "t": "Tentative fixes towards spawning issues in Fornax Alliance Bounties (notably Racket and Survival).",
+         "d": 1
+        },
+        {
+         "t": "Fixed the Hokra Brothers being fully healed when affected by the Black Rain.",
+         "d": 1
+        },
+        {
+         "t": "Fixed cases of the Hokra Brothers being permanently invulnerable.",
+         "d": 1
+        },
+        {
+         "t": "Fixed cases of players falling infinitely when going through the Elder Rustgarden streaming tunnel too quickly.",
+         "d": 1
+        },
+        {
+         "t": "Now players should be teleported safely back to where they started.",
+         "d": 2
+        },
+        {
+         "t": "Fixed Garvon's 'Trade for Fornax Alliance Portau Cards' costs scaling with the rarity of the Fornax Alliance Portau Card. Now all costs are standardized.",
+         "d": 1
+        },
+        {
+         "t": "Fixed Limbo's Rift being able to prevent players from delivering Stolen Chips to Kin in Racket.",
+         "d": 1
+        },
+        {
+         "t": "Fixed cases of players crashing and/or not being able to progress upon delivering Chips to [SPOILER].",
+         "d": 1
+        },
+        "Players who lost all of their Chips due to this bug should see them restored as of this hotfix.Fixed Brysko's Chimera Skin not playing his voice lines in the Arsenal.",
+        "Fixed \"Kill Sentients\" Riven Challenges not counting Tau Sentients.",
+        {
+         "t": "Also fixed the Protovyte Armor Set not counting kills from Tau Sentients.",
+         "d": 1
+        },
+        "Fixed Laika's Stena-Zix weapon being able to generate Rivens.",
+        {
+         "t": "Upon receiving this update, all Stena-Zix Rivens will be rerolled to a different random Melee weapon. If you engaged in a trade involving one of these Rivens, please contact support for next steps.",
+         "d": 1
+        },
+        "Fixed the Axi B13 Relic rewarding a built Carrier Prime instead of the Carrier Prime Blueprint, and the Meso V19 doing the same for the Wyrm Prime (rewarding built Wyrm Prime instead of the blueprint).",
+        "Fixed Laika not regenerating shields when out of combat.",
+        "Fixed certain objectives being progression stopped in Deepmines Bounties.",
+        "Fixed Nekros' Descerate applying to Rare Specimen drops in Perita.",
+        "Fixed Dagath's Rakhali's Charge not properly applying lifesteal.",
+        "Fixed being able to select certain Lith, Meso, and Neo Prime Legends Relics for Axi Era Void Fissure missions.",
+        "Fixed being unable to Dissolve Magus Phase for Vosfor."
+       ]
+      },
+      {
+       "title": "Tau Quest Changes and Fixes",
+       "items": [
+        "Made various minor polish changes throughout the Tau quest.",
+        "Removed the ability to access certain vendors in the Tau quest to avoid players spending Chips before they should.",
+        {
+         "t": "If you are in a state where you spent your Chips, you can continue to earn them through Portau matches, or you can contact support to revert the purchases.",
+         "d": 1
+        },
+        "Fixed a crash in a specific fight during the Tau quest.",
+        "Fixed a crash after exiting The Ringway in the quest.",
+        "Fixed a case of the player getting stuck in a loading tunnel when returning to Manifold 90-BF.",
+        "Fixed interacting with the Three-Eyed Jester too quickly causing the quest stage to not progress.",
+        "Fixed Protea's Temporal Anchor being able to return players behind a locked door in the Tau quest.",
+        "Fixed a door not opening in an early stage of the Tau quest if players spent too long wandering around as Brysko. Sol forbid he enjoys the sights a little bit.",
+        "Fixed dying as Brysko in a certain stage resulting in all of his abilities being unlocked.",
+        "Fixed a certain node in the Tau quest having a Grineer tile as the preview image.",
+        "Fixed cases of Albrecht Entrati not saying all of his dialogue in an early section of the quest.",
+        "Fixed Narin's Blessing VFX appearing on Brysko in the quest.",
+        "Fixed Origin System resources spawning in a specific stage.",
+        "Fixed Hive Drowned Cores dropping during the Tau quest.",
+        "Fixed the Drifter showing up when they're not supposed to during the quest.",
+        "Fixed Converted Adversaries being able to spawn in the quest.",
+        "Fixed various script errors related to the Tau quest.",
+        "Fixed a loss of function if the Mission Progress screen was open while transitioning into a Hub in the quest."
+       ]
+      },
+      {
+       "title": "General Perita Fixes",
+       "items": [
+        "Fixed enemies continuing to spawn after the mission objective is complete in Engineer Defense.",
+        "Fixed Ooid (Sandstorm Survival) not being unlocked after completing Olivine (Exterminate) on Perita.",
+        {
+         "t": "Before, only the World Seeder Oasis was unlocked, requiring players to visit the hub first before they could play the next mission.",
+         "d": 1
+        },
+        "Fixed cases of Rare Specimens being able to spawn under the map.",
+        "Fixed Sump Kaithe Riders idling on the ground after being killed on their Kaithes instead of actually dying. Talk about horsing around.",
+        {
+         "t": "Note: this was just a visual bug. They were in fact dead!",
+         "d": 1
+        },
+        "Fixed Clients not hearing the SFX when the Pollinator defense starts, or when depositing Pollen in Harvest.",
+        "Fixed a Somachord fragment not spawning in a specific tile in Perita.",
+        "Fixed minor performance issues related to lighting in the Ancient Thumper assassinate mission.",
+        "Fixed being unable to use Perita Captura Scenes.",
+        "Script Errors:",
+        {
+         "t": "Fixed a script error related to pop-ups in Perita missions.",
+         "d": 1
+        },
+        {
+         "t": "Fixed a script error caused by the Sump Horse Person being ragdolled.",
+         "d": 1
+        }
+       ]
+      },
+      {
+       "title": "General Fornax Fixes",
+       "items": [
+        "Fixed the Fornax Alliance Portau Cards spawn rates not matching their intended rarity.",
+        "Fixes towards the Dorakk not spawning in Mayhem Bounties.",
+        "Fixed the \"maintain life support for x minutes\" Fornax bounty challenge not tracking after the number of listed minutes has passed.",
+        "Fixed performance issues caused by VFX various Hokra Brothers abilities.",
+        "Fixed performance issues related to explosions on The Ringway.",
+        "Fixed Eidolon Rainseeds appearing invisible.",
+        {
+         "t": "Also fixed the Fornax Ante challenge text referring to them as \"boils\".",
+         "d": 1
+        },
+        "Fixed the Manifold 90-BF \"Complete Assassination Missions\" challenge in the Fornax Ante tracking completions of Assassinations outside of Fornax.",
+        "Fixed the Elder Rustgarden \"Heavy Weapons deal 25% increased damage to Sentients\" upgrade in the Fornax Ante not being applied.",
+        "Fixed the Fornax Spy Vault glass breaking VFX not appearing for Clients.",
+        "Fixed Garvon's Fornax Alliance Card offerings having incorrect descriptions for the card type (Ace had a description for Kings, etc.).",
+        "Fixed waypoint issues on the tile outside of the Manifold 90-BF.",
+        "Fixed a host migration while a Client is dead from falling in Fornax resulting in the returning dead player being stuck falling (almost) infinitely.",
+        "Fixed Clients sometimes not hearing the hack complete SFX in Fornax Spy.",
+        "Fixed missing SFX from Three-Eye Jester buffs.",
+        "Fixed cases of Three-Eye Jesters not spawning on flat ground, causing them to \"pop\" up when interacted with.",
+        "Fixed a stretched texture in a Fornax tile.",
+        "Fixed The Ringway camera movement while docking at the Lastbloom Lounge when coming from Manifold BF-09.",
+        "Fixed a visual map hole in a Fornax tile.",
+        "Fixed minor blocking volume issues in Fornax hubs.",
+        "Fixed missing SFX when teleporting to extraction in Fornax.",
+        "Fixed overlapping UI elements in the Bounty Complete screen on Fornax.",
+        "Script Errors:",
+        {
+         "t": "Fixed a script error related to waypoint logic in Mayhem.",
+         "d": 1
+        },
+        {
+         "t": "Fixed a script error when going through a transition to a hub.",
+         "d": 1
+        },
+        {
+         "t": "Fixed a script error related to the minimap in Tau.",
+         "d": 1
+        },
+        {
+         "t": "Fixed a script error related to Three-Eyed Jesters.",
+         "d": 1
+        },
+        {
+         "t": "Fixed a script error if the expanded map was closed before it could fully initialize.",
+         "d": 1
+        },
+        "Fixed a crash related to The Ringway."
+       ]
+      },
+      {
+       "title": "Jelrin & Zoff Fixes",
+       "items": [
+        "Fixed Jeldrin & Zoff being invisible for returning players.",
+        "Fixed Jedric & Zoff partially not appearing in cutscenes for clients.",
+        "Fixed edge cases of the Jeldrin & Zoff arena doors not locking after the fight has started.",
+        "Fixed various minor polish issues related to the Jeldrin and Zoff fight arena.",
+        "Fixed Jeldrin & Zoff's combined form not having a Codex entry.",
+        "Script Errors:",
+        {
+         "t": "Fixed a script error in the Jeldrin and Zoff fight.",
+         "d": 1
+        },
+        {
+         "t": "Fixed a script error when executing Jelric & Zoff.",
+         "d": 1
+        }
+       ]
+      },
+      {
+       "title": "Portau Fixes",
+       "items": [
+        "Made various polish changes to the Portau interface and tutorial screen.",
+        "Fixed spamming the Bet Against Tenno button causing players to lose Chips for every input.",
+        "Fixed a case of players spontaneously losing a Portau match mid-game.",
+        "Fixed various polish issues with Portau gameplay.",
+        "Fixed the cursor not snapping to the first card in your Hand in Portau while using a controller.",
+        "Fixed various script errors related to Portau."
+       ]
+      },
+      {
+       "title": "Miscellaneous Fixes",
+       "items": [
+        "Fixed performance issues related to projectiles from Gauss' Redline Barrage.",
+        "Fixed Voruna's Voidshell Leg Armor Auxiliary overriding any equipped materials on the Voruna Voidshell Skin.",
+        "Fixed Voruna's Leg Armor Auxiliary Attachments not taking energy tints.",
+        "Fixed edge cases of Clients being unable to dismount Rakhali during Dagath's Rakhali's Charge.",
+        "Fixed being unable to trade Caustic Scope (now Caustic Fortuity).",
+        "Fixed multiple teleport volumes appearing in the pathway towards the end of The War Within quest.",
+        "Fixed having the Skaut Prime Skin equipped resulting in the player's Navigation screen to become dusty (literally).",
+        "Fixed Arcane Barricade, Arcane Thermodynamic, and Secondary Targe not appearing in the Arcane Management screen or the Codex if unowned.",
+        "Fixed the \"A Byte-Sized Adventure\" Somachord not appearing in player inventories after being purchased at Amir's Fables & Frontiers Store.",
+        "Fixing Fibonacci's glass being too cloudy in the Sanctum Anatomica.",
+        "Fixed Sentinel Skin dioramas previewing the Laika Hound Skin instead.",
+        "Fixed various cosmetic offset issues on Brysko.",
+        "Fixed various offset issues with the Fussami Armor set.",
+        "Fixed minor polish issues on Operator Sleeves for post-Tau Quest Operators.",
+        "Fixed Kavat ears and tails appearing on the Laika Hound Skin market diorama.",
+        "Fixed Honoria pop-ups appearing while the Codex is open.",
+        "Fixed the Loki Prime Legends pack description incorrectly saying Limbo.",
+        "Fixed a file path appearing in Tau loading tips.",
+        "Fixed performance issues caused by having a massive amount of items on your wishlist."
+       ]
+      },
+      {
+       "title": "Miscellaneous Script Errors",
+       "items": [
+        "Fixed a script error when selecting a booster notification with the Tau Navigation screen open.",
+        "Fixed a script error related to Nidus' Parasitic Link.",
+        "Fixed a script error when equipping Mods on Laika.",
+        "Fixed a script error related to dioramas.",
+        "Fixed a script error related to the Eris Mortem cinematic.",
+        "Fixed a script error when exiting Titania's Razorwing.",
+        "Fixed a rare script error when selecting a Relic reward.",
+        "Fixed a script error related to Brysko's Corecracker.",
+        "Fixed a script error when viewing Ash's market diorama.",
+        "Fixed a script error related to the Duviri Decree screen.",
+        "Fixed a script error related to Equinox."
+       ]
+      }
+     ]
+    }
+   ]
+  },
   {
    "slug": "45-0-1",
    "version": "45.0.1",
@@ -107,9 +525,9 @@
    "forum": "https://forums.warframe.com/topic/1534598-update-45-tau/",
    "date": "2026-12-09",
    "dateSource": "patch notes",
-   "tldr": "Table of Contents; New Cinematic Quest: Tau; New Star Chart: Tau System; Tau System: Fornax. 147 fixes, 433 other changes.",
+   "tldr": "Table of Contents; New Cinematic Quest: Tau; New Star Chart: Tau System; Tau System: Fornax. 147 fixes, 441 other changes.",
    "fixes": 147,
-   "changes": 433,
+   "changes": 441,
    "highlights": [
     "Table of Contents",
     "New Cinematic Quest: Tau",
@@ -2846,10 +3264,16 @@
         },
         {
          "p": "Standing with the Cleaving Glaive is earned by finding Rare Specimens in Perita missions and turning them in at Catulast in the World-Seeder Oasis. They are also used as sacrifices to rank up with the Syndicate."
-        },
-        {
-         "p": "These specimens are found in larvae form throughout Perita. They have a blue glow and make soft chittering sounds when you are near them. Pick them up so that they can be identified once you extract from the mission."
-        },
+        }
+       ]
+      },
+      {
+       "title": "How to Earn Rare Specimens",
+       "items": [
+        "These specimens are found in larvae form throughout Perita. They have a blue glow and make soft chittering sounds when you are near them. Pick them up so that they can be identified once you extract from the mission.",
+        "Guaranteed 1x Rare Specimen from defeating Ancient Thumper (Garnet Assassination mission).",
+        "Drops from defeated Sandstorm Commander and Sump Cataphract enemies.",
+        "Chance at being rewarded from completing Perita missions.",
         {
          "p": "Image Description: On the top of a precipice in Perita, Brysko looks down on a Rare Specimen Medallion pickup that appears as a larva, glowing with a bright blue hue."
         },
@@ -3176,7 +3600,27 @@
          "p": "Guaranteed rewards for defeating the Ancient Thumper include:"
         },
         "5 Distilled Lashali (10 on Steel Path)",
-        "One of the following Arcanes:",
+        "1 of the following Rare Specimens:",
+        {
+         "t": "Coleoptera Lashalus",
+         "d": 1
+        },
+        {
+         "t": "Coprophage Feaster",
+         "d": 1
+        },
+        {
+         "t": "Blattodea Skitter",
+         "d": 1
+        },
+        {
+         "t": "Mantodea Imperatrix",
+         "d": 1
+        },
+        {
+         "p": "As well as a chance at one of the following drop table rewards:"
+        },
+        "1 of the following Arcanes:",
         {
          "t": "Arcane Glacier",
          "d": 1
@@ -3193,6 +3637,17 @@
          "t": "Arcane Rapport",
          "d": 1
         },
+        "1 of the following Rare Specimens:",
+        {
+         "t": "Mantodea Imperatrix",
+         "d": 1
+        },
+        {
+         "t": "Blattodea Skitter",
+         "d": 1
+        },
+        "Bits Cache",
+        "Endo",
         {
          "p": "See exact drop tables on our official droptable site."
         },
@@ -12752,71 +13207,6 @@
         "Further improved handling of corrupt shader caches in DirectX 11.",
         "Made systemic micro-optimizations to DirectX 11 rendering.",
         "Fixed spotloading when using a Kubrow or Kavat in Höllvania missions.",
-        {
-         "p": "For list of known issues that are on our radar, visit our dedicated thread: https://forums.warframe.com/topic/1519687-known-issues-amirs-shockwave/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "43-5-1",
-   "version": "43.5.1",
-   "kind": "hotfix",
-   "title": "Amir's Shockwave: Hotfix 43.5.1",
-   "url": "https://www.warframe.com/en/patch-notes/pc/43-5-1",
-   "forum": "https://forums.warframe.com/topic/1519795-amir%E2%80%99s-shockwave-hotfix-4351/",
-   "date": "2026-08-12",
-   "dateSource": "patch notes",
-   "tldr": "10 fixes.",
-   "fixes": 10,
-   "changes": 0,
-   "highlights": [],
-   "mentions": [
-    {
-     "name": "Cronus",
-     "kind": "Weapon",
-     "n": 1
-    },
-    {
-     "name": "Sirius & Orion",
-     "kind": "Warframe",
-     "n": 1
-    },
-    {
-     "name": "Talons",
-     "kind": "Weapon",
-     "n": 1
-    },
-    {
-     "name": "Xaku",
-     "kind": "Warframe",
-     "n": 1
-    }
-   ],
-   "parts": [
-    {
-     "title": "Amir's Shockwave: Hotfix 43.5.1",
-     "sections": [
-      {
-       "title": "Fixes",
-       "items": [
-        "Fixed Clients crashing when encountering certain Surge Eximus units.",
-        "Fixed the Cronus Blueprint only dropping once from the Vor fight.",
-        {
-         "t": "Now it's a guaranteed drop each time you defeat Vor.",
-         "d": 1
-        },
-        "Fixed Sirius' Light Sanctuary VFX being invisible for players with Particle Quality set to Low (or on platforms without access to this setting).",
-        "Fixed Vena not using her Talons and targeting enemies as an on-call Crew member.",
-        "Fixed some cases of \"Fable Master\" appearing instead of the intended \"Fablemaster\" in Amir's Fables & Frontiers.",
-        "Fixed Amir forgetting to clean up a few items from the internet cafe when setting up for Höllvandeim in the Höllvania Central Mall.",
-        "Fixed minor performance issues related to Orion's Black Hole's VFX.",
-        "Fixed Orion's Astral Shell ability's VFX sometimes appearing white upon recast.",
-        "Fixed various script errors related to Sirius & Orion's Celestial Clash.",
-        "Fixed a script error related to Xaku's The Lost ability.",
         {
          "p": "For list of known issues that are on our radar, visit our dedicated thread: https://forums.warframe.com/topic/1519687-known-issues-amirs-shockwave/"
         }
