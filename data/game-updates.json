@@ -2,19 +2,19 @@
  "source": "https://www.warframe.com/en/patch-notes",
  "note": "Parsed from the official Warframe patch notes. TL;DR = DE section headings plus item counts; mentions = names from the calculator data found in the notes.",
  "parser": 2,
- "checkedAt": "2026-12-11T11:09:15.951Z",
+ "checkedAt": "2026-12-12T06:09:07.239Z",
  "releases": [
   {
    "slug": "45-0-2",
    "version": "45.0.2",
    "kind": "hotfix",
-   "title": "Tau: Hotfix 45.0.2",
+   "title": "Tau: Hotfix 45.0.2 + 2.1",
    "url": "https://www.warframe.com/en/patch-notes/pc/45-0-2",
    "forum": "https://forums.warframe.com/topic/1535935-tau-hotfix-4502/",
    "date": "2026-12-10",
    "dateSource": "patch notes",
-   "tldr": "Tau; Tau Quest; General Perita; General Fornax. 104 fixes, 15 other changes.",
-   "fixes": 104,
+   "tldr": "Tau; Tau Quest; General Perita; General Fornax. 106 fixes, 15 other changes.",
+   "fixes": 106,
    "changes": 15,
    "highlights": [
     "Tau",
@@ -98,6 +98,22 @@
     }
    ],
    "parts": [
+    {
+     "title": "Tau: Hotfix 45.0.2.1",
+     "sections": [
+      {
+       "title": "Fixes",
+       "items": [
+        "Fixed Spy Vault symbols not properly appearing when playing subsequent Fornax Spy missions.",
+        "Fixed being unable to transition from the Höllvania Central Mall and the Backrooms.",
+        {
+         "t": "This issue resulted in The Hex quest being progression stopped. Players stuck in the Quest should now be able to continue!",
+         "d": 1
+        }
+       ]
+      }
+     ]
+    },
     {
      "title": "Tau: Hotfix 45.0.2",
      "sections": [
