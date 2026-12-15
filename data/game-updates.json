@@ -2,7 +2,7 @@
  "source": "https://www.warframe.com/en/patch-notes",
  "note": "Parsed from the official Warframe patch notes. TL;DR = DE section headings plus item counts; mentions = names from the calculator data found in the notes.",
  "parser": 2,
- "checkedAt": "2026-12-12T06:09:07.239Z",
+ "checkedAt": "2026-12-15T02:43:25.541Z",
  "releases": [
   {
    "slug": "45-0-2",
@@ -3018,7 +3018,7 @@
          "p": "From the Oasis, you will meet Chief Neressh and her son Catulast. They are your access to the Cleaving Glaive Syndicate and their many offerings."
         },
         {
-         "p": "Image Description: Chief Neressh looks out into the distance scowling yet proud with her piercing green eyes. Her armor shows signs of weathering and its colors, along with her cloth wraps, match the colors of the Kaithe behind her with its orange tones."
+         "p": "Image Description: Chief Neressh looks out into the distance scowling yet proud with her piercing green eyes. Her armor shows signs of weathering and its colors, along with her cloth wraps, match the colors of the horse behind her with its orange tones."
         }
        ]
       },
@@ -3268,7 +3268,7 @@
          "p": "Each time you rank up you will be able to select a reward from a list of Syndicate offerings. You will also progressively unlock more offerings from Chief Neressh and Catulast!"
         },
         {
-         "p": "Image Description: Brysko's back to us as he stands before Chief Neressh. Two of the Cleaving Glaive warriors flank her while a Kaithe grazes in the background."
+         "p": "Image Description: Brysko's back to us as he stands before Chief Neressh. Two of the Cleaving Glaive warriors flank her while a horse grazes in the background."
         }
        ]
       },
@@ -3335,7 +3335,7 @@
         },
         "Used to craft various Blueprints across Tau.",
         {
-         "p": "Image Description: A Sump Dazannah warrior stands with their sword drawn with other Dazannah and Kaithes behind them. In the background is a massive structure covered in overgrown moss and ivy."
+         "p": "Image Description: A Sump Dazannah warrior stands with their sword drawn with other Dazannah and horses behind them. In the background is a massive structure covered in overgrown moss and ivy."
         }
        ]
       },
