@@ -2,8 +2,143 @@
  "source": "https://www.warframe.com/en/patch-notes",
  "note": "Parsed from the official Warframe patch notes. TL;DR = DE section headings plus item counts; mentions = names from the calculator data found in the notes.",
  "parser": 2,
- "checkedAt": "2026-12-17T01:55:13.430Z",
+ "checkedAt": "2026-12-17T22:29:17.863Z",
  "releases": [
+  {
+   "slug": "45-0-5",
+   "version": "45.0.5",
+   "kind": "hotfix",
+   "title": "Tau: Hotfix 45.0.5",
+   "url": "https://www.warframe.com/en/patch-notes/pc/45-0-5",
+   "forum": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505/",
+   "date": "2026-12-17",
+   "dateSource": "patch notes",
+   "tldr": "Fornax Spawn. 20 fixes, 7 other changes.",
+   "fixes": 20,
+   "changes": 7,
+   "highlights": [
+    "Fornax Spawn"
+   ],
+   "mentions": [
+    {
+     "name": "Banshee",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
+     "name": "Boar Prime",
+     "kind": "Weapon",
+     "n": 1
+    },
+    {
+     "name": "Dagath",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
+     "name": "Fang Prime",
+     "kind": "Weapon",
+     "n": 1
+    }
+   ],
+   "parts": [
+    {
+     "title": "Tau: Hotfix 45.0.5",
+     "sections": [
+      {
+       "title": "Fornax Spawn Changes and Fixes",
+       "items": [
+        "Improved the frequency of enemy spawns in squads in Fornax by doubling the frequency at which spawn points are reused. More frequent spawn point usage addresses cases of enemy spawns appearing to dry up in open tiles for squads.",
+        {
+         "t": "Dev Note: We recognize that each Hotfix has brought some degree of thrash to the spawn density, and we sincerely apologize for the headache it has caused. Our team took a serious deep evaluation, with stat comparisons to other gamemodes, to bring it more in line with the rest of the Star Chart.",
+         "d": 1
+        },
+        "Fixed cases of no enemies spawning in subsequent Fornax missions after completing a Fornax Void Cascade.",
+        {
+         "t": "We believe this was the main cause of enemies not spawning at all in Fornax missions, but we will continue to monitor reports!",
+         "d": 1
+        },
+        "Fixed transitioning between Hubs using The Ringway or Nightwalks resulting in the Black Rain not triggering in subsequent missions.",
+        {
+         "t": "Since this issue could result in a progression stop for the \"Drown the Drowners\" Bounty modifier, we have temporarily removed that modifier as an extra precaution until the new year.",
+         "d": 1
+        }
+       ]
+      },
+      {
+       "title": "Changes",
+       "items": [
+        "Increased the rate of Chimeric Distillate's drop rate from enemies in Fornax.",
+        {
+         "t": "This is meant to be a rare resource, but the acquisition rate was quite low considering players need to obtain 100 for Rank 5 of the Fornax Alliance. In addition to breaking containers, killing enemies should be a more reliable source (while still respecting its status as a rare resource).",
+         "d": 1
+        },
+        {
+         "t": "Added a waypoint to Chimeric Distillate drops, similar to Argon Crystals.",
+         "d": 1
+        },
+        {
+         "t": "Added a pop-up when picking up Chimeric Distillate.",
+         "d": 1
+        },
+        "Reduced the cost of the Rain & Shine Right Gauntlet Blueprint at Vyathan from 15,000 Standing to 5,000 Standing.",
+        {
+         "t": "Players who purchased this blueprint at the higher cost will have the Standing refunded in the form of Fornax Alliance Cards via a script after this hotfix.",
+         "d": 1
+        },
+        {
+         "t": "Update - 5pm ET: The script has been run and affected players should see the Fornax Alliance Cards as a refund in their inbox!",
+         "d": 1
+        },
+        "Reduced the maximum number of High Value objects required for the Insurance Nightmare Mayhem Bounty modifier to 15.",
+        {
+         "t": "Squads who quickly increased their notoriety could end up missing the marked High Value objects, often requiring them to backtrack to find them. Reducing the total number should address that flow, and we can revisit if additional fixes are needed in the new year.",
+         "d": 1
+        },
+        "Increased the Ducat Price on the Boar Prime and Fang Prime Blueprints from 15 to 25 due to these pieces having both Common and Uncommon rarity in different Void Relics.",
+        "Updated an objective description in the Prologue to Tau quest to address player confusion.",
+        "Refunded Chips to players who purchased the Queen of Suns Decoration at the incorrect price prior to Hotfix 45.0.4."
+       ]
+      },
+      {
+       "title": "Fixes",
+       "items": [
+        "Fixed cases of Omnia Fissures not spawning on Fornax.",
+        "This was hotdropped earlier today!",
+        "Fixed cases of Drowner enemies being unkillable when ragdolled, which could result in certain \"kill enemies to proceed\" mission objectives to be uncompletable.",
+        "Fixed Evasive Recovery's effect being tripled due to it earning stacks for each separate parkour maneouvre, meaning three separate stacks could apply from Rolling, Bullet Jumping, and Double Jumping.",
+        {
+         "t": "Now, all parkour maneouvres contribute to the same stack, returning it to its intended cap of 30 health per second.",
+         "d": 1
+        },
+        "Fixed the Lith N27, Lith O8, and Neo D11 Relics not being available in Catulast's wares.",
+        "Fixed the end-of-mission cinematic dioramas not playing for certain players at the end of the Tau quest.",
+        "Fixed having an active Quest preventing clues from The Fornax Informer from showing up.",
+        "Fixed missing SFX on the Tau/Origin System toggle in the Star Chart.",
+        "Fixed Salvaged Bolkors and Drowner Dowagers being able to spawn enemies beyond the enemy cap if all players are dead, resulting in performance issues that could lead to a crash."
+       ]
+      },
+      {
+       "title": "Script Errors",
+       "items": [
+        "Fixed a script error related to Salvaged Bolkors in Sandstorm Survival.",
+        "Fixed a script error related to Sirius' Light's Sanctuary.",
+        "Fixed a script error related to Dagath's Rakhali's Charge.",
+        "Fixed a script error related to Brysko's passive.",
+        "Fixed a script error related to Allies spawned by The Fornax Ante buffs.",
+        "Fixed a script error related to the Hokra Brothers' abilities.",
+        "Fixed a script error related to the Drowner Alkonost.",
+        "Fixed a crash in Fornax Void Cascade.",
+        "Fixed a crash related to Banshee's Gaseous Quake.",
+        {
+         "p": "For a list of known issues that are on our radar, visit our dedicated thread: https://forums.warframe.com/topic/1534579-known-issues-tau"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   {
    "slug": "45-0-4",
    "version": "45.0.4",
@@ -13909,57 +14044,6 @@
         "Fixed a script error related to casting Wellspring and then Jade Stars in Railjack missions.",
         {
          "p": "For list of known issues that are on our radar, visit our dedicated thread: https://forums.warframe.com/topic/1523875-known-issues-iceblade-of-narin/"
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "43-5-4",
-   "version": "43.5.4",
-   "kind": "hotfix",
-   "title": "Amir's Shockwave: Hotfix 43.5.4",
-   "url": "https://www.warframe.com/en/patch-notes/pc/43-5-4",
-   "forum": "https://forums.warframe.com/topic/1520771-amir%E2%80%99s-shockwave-hotfix-4354/",
-   "date": "2026-08-19",
-   "dateSource": "WARFRAME Wiki",
-   "tldr": "10 fixes.",
-   "fixes": 10,
-   "changes": 0,
-   "highlights": [],
-   "mentions": [
-    {
-     "name": "Baruuk",
-     "kind": "Warframe",
-     "n": 1
-    },
-    {
-     "name": "Yareli",
-     "kind": "Warframe",
-     "n": 1
-    }
-   ],
-   "parts": [
-    {
-     "title": "Amir's Shockwave: Hotfix 43.5.4",
-     "sections": [
-      {
-       "title": "Fixes",
-       "items": [
-        "Fixed lighting in the Backroom causing various metallic items to appear significantly darker than before.",
-        "Fixed Yareli being unable to initiate Last Gasp if Merulina had died before Last Gasp was triggered.",
-        "Fixed Surge Eximus becoming braindead after being Silenced mid-sprint.",
-        "Fixed Tempera Amp Skin causing Operator Amps with an Alt-Fire to sometimes not respond to Alt-Fire inputs or the Fire Manual Trigger Weapons Continuously toggle.",
-        "Fixed DJ Shockwave's transmissions and radio broadcasts being a little too loud.",
-        "Fixed performance issues caused by Arthur's Exalted Blade and Quincy's Neutralizer in the special Fables & Frontiers mission.",
-        "Fixed performance issues related to Surge Eximus electricity attacks.",
-        "Fixed Daiku and Daiku Prime's animations being broken with certain bow skins equipped.",
-        "Fixed a script error when customizing loadouts.",
-        "Fixed a crash related to Baruuk's Elude.",
-        {
-         "p": "For list of known issues that are on our radar, visit our dedicated thread: https://forums.warframe.com/topic/1519687-known-issues-amirs-shockwave/"
         }
        ]
       }
