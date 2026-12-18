@@ -2,20 +2,20 @@
  "source": "https://www.warframe.com/en/patch-notes",
  "note": "Parsed from the official Warframe patch notes. TL;DR = DE section headings plus item counts; mentions = names from the calculator data found in the notes.",
  "parser": 2,
- "checkedAt": "2026-12-17T22:29:17.863Z",
+ "checkedAt": "2026-12-18T20:03:06.343Z",
  "releases": [
   {
    "slug": "45-0-5",
    "version": "45.0.5",
    "kind": "hotfix",
-   "title": "Tau: Hotfix 45.0.5",
+   "title": "Tau: Hotfix 45.0.5 + 5.1",
    "url": "https://www.warframe.com/en/patch-notes/pc/45-0-5",
    "forum": "https://forums.warframe.com/topic/1539345-tau-hotfix-4505/",
    "date": "2026-12-17",
    "dateSource": "patch notes",
-   "tldr": "Fornax Spawn. 20 fixes, 7 other changes.",
+   "tldr": "Fornax Spawn. 20 fixes, 10 other changes.",
    "fixes": 20,
-   "changes": 7,
+   "changes": 10,
    "highlights": [
     "Fornax Spawn"
    ],
@@ -42,6 +42,27 @@
     }
    ],
    "parts": [
+    {
+     "title": "Tau: Hotfix 45.0.5.1",
+     "sections": [
+      {
+       "title": "Changes",
+       "items": [
+        "Removed the \"Kill x Eximus\" bounty objective from Fornax Bounties.",
+        {
+         "t": "There appears to be a wider issue affecting Eximus spawn rates in Fornax, which was resulting in a frustrating experience when attempting to complete this specific Bounty. The team is working on addressing the core issue, so we are temporarily removing the Bounty Challenge until the new year.",
+         "d": 1
+        },
+        "The Plat Flip Emote animation now loops endlessly due to player request!",
+        "Added the ability to set the Visual Effects Intensity slider to zero.",
+        {
+         "t": "This should allow players affected by the lightning VFX in Fornax to remove their effects entirely.",
+         "d": 1
+        }
+       ]
+      }
+     ]
+    },
     {
      "title": "Tau: Hotfix 45.0.5",
      "sections": [
