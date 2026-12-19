@@ -232,6 +232,20 @@ if (data.incarnon) {
   eq('Every change log entry has a TL;DR and sections', log.every(e => e.tldr && e.tldr.length > 20 && e.sections.length), true);
 }
 
+// 22b. Promo codes: unique names, featured rewards, checked date
+{
+  global.window = global.window || {};
+  require('../data/codes.js');
+  const codes = global.window.WF_CODES;
+  const all = [].concat(codes.featured || [], codes.community || [], codes.creator || []);
+  const names = all.map(c => c.code.toLowerCase());
+  eq('Promo codes list is dated', codes.checkedAt === '2026-12-19', true);
+  eq('Promo codes are unique', names.length === new Set(names).size, true);
+  eq('Featured codes include KULLERVO-PRIME with 2026-12-31 expiry', codes.featured.some(c => c.code === 'KULLERVO-PRIME' && c.expires === '2026-12-31' && c.reward), true);
+  eq('Every listed promo code has a reward', all.every(c => c.code && c.reward), true);
+  eq('Promo code count matches the 2026-12-19 check', all.length, 316);
+}
+
 // 23. Patch notes parser, on markup copied from the structure of warframe.com/en/patch-notes/pc/44-1-2 (trimmed)
 {
   const PN = require('../scripts/patch-notes.js');

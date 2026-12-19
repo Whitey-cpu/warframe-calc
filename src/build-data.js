@@ -247,6 +247,33 @@ function applyExtras(data, x) {
         }
       }
     }
+    // Restore mods that still exist in game but dropped out of @wfcd/items.
+    for (const o of ov.mods || []) {
+      if (data.mods.some(m => m.name === o.name && (!o.type || m.type === o.type))) continue;
+      const stats = o.stats || [];
+      const parsed = WF.parser.parseStats(stats, { name: o.name });
+      const mod = {
+        requiresTrigger: o.requiresTrigger || null,
+        name: o.name,
+        type: o.type,
+        compat: o.compat,
+        drain: o.drain,
+        maxRank: o.maxRank,
+        polarity: o.polarity,
+        rarity: o.rarity,
+        exilus: !!o.exilus,
+        augment: !!o.augment,
+        set: o.set || null,
+        image: o.image || null,
+        stats,
+        effects: parsed.effects,
+        unparsed: parsed.unparsed,
+        url: o.url || null
+      };
+      addNote(mod, `Restored because @wfcd/items omitted this mod (${o.source})`);
+      data.mods.push(mod);
+    }
+    data.mods.sort((a, b) => a.name.localeCompare(b.name));
   }
 }
 

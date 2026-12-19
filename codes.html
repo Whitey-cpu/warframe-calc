@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<title>Warframe Codes - Warframe Damage Calc</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<meta name="description" content="Currently active Warframe promo codes with rewards and expiry. Redeem at warframe.com/promocode or in the in-game Market. Codes are case-insensitive.">
+<link rel="stylesheet" href="ui/style.css">
+<script>try { var t = JSON.parse(localStorage.getItem('wfcalc.theme') || 'null'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+</head>
+<body class="codes-page">
+<main class="codes">
+  <a class="back btn ghost sm" href="./">&larr; Back to the calculator</a>
+  <h1>Warframe codes</h1>
+  <p class="muted">Active redeem codes for glyphs, decorations and other free items. Codes are case-insensitive. Redeem at <a href="https://www.warframe.com/promocode" target="_blank" rel="noopener">warframe.com/promocode</a> or in the in-game Market.</p>
+  <p class="codes-note panel">Each code works once per account. An expired or unknown code shows <b>INVALID CODE, PLEASE TRY AGAIN</b>. This list was checked on <time datetime="2026-12-19">December 19, 2026</time> against the WARFRAME Wiki, official event pages and the pinned forum thread. Digital Extremes can expire a code without notice.</p>
+
+  <section aria-labelledby="featuredHead">
+    <h2 id="featuredHead">Featured codes</h2>
+    <div id="featuredCodes" class="code-grid"></div>
+  </section>
+
+  <details class="codes-more" id="communityBox">
+    <summary>Community glyphs <span class="muted" id="communityCount"></span></summary>
+    <p class="muted small">Community and Discord glyphs listed as active on the pinned forum thread.</p>
+    <div id="communityCodes" class="code-list"></div>
+  </details>
+
+  <details class="codes-more" id="creatorBox">
+    <summary>Creator glyph codes <span class="muted" id="creatorCount"></span></summary>
+    <p class="muted small">Content creator glyphs from the pinned forum list. Search by name, then copy a code or open the official redeem page.</p>
+    <label class="codes-search">Search creator codes
+      <input type="search" id="creatorSearch" placeholder="Creator name" autocomplete="off">
+    </label>
+    <p class="muted small" id="creatorShown" aria-live="polite"></p>
+    <div id="creatorCodes" class="code-list"></div>
+  </details>
+
+  <section class="codes-sources" aria-labelledby="srcHead">
+    <h2 id="srcHead">Sources</h2>
+    <ul id="codesSources"></ul>
+  </section>
+
+  <p class="muted small codes-foot">A free fan-made tool by <a href="https://hardn.net" target="_blank" rel="noopener">hardn</a>. Not affiliated with or endorsed by Digital Extremes. Warframe and all related names are trademarks of Digital Extremes Ltd.</p>
+</main>
+<script defer src="data/codes.js"></script>
+<script defer src="ui/codes.js"></script>
+</body>
+</html>

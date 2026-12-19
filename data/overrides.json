@@ -1,5 +1,5 @@
 {
- "_readme": "Hand-checked official values applied on top of the datasets when they lag. Every entry names its source. Edit with care.",
+ "_readme": "Hand-checked official values applied on top of the datasets when they lag. Every entry names its source. Edit with care. Weapon entries use set / attackSet. Mod entries restore a missing mod by name when @wfcd/items drops it.",
  "gameBuild": {
   "latestHotfix": "44.1.1",
   "latestHotfixDate": "2026-10-08",
@@ -154,6 +154,60 @@
     }
    },
    "source": "WARFRAME Wiki https://wiki.warframe.com/w/Tenet_Plinx: regenerates 20 ammo/s, 0.8s delay; reload speed only affects the delay (https://wiki.warframe.com/w/Battery_Weapon)"
+  }
+ ],
+ "mods": [
+  {
+   "name": "Combat Reload",
+   "type": "Primary Mod",
+   "compat": "Tigris",
+   "drain": 4,
+   "maxRank": 5,
+   "polarity": "naramon",
+   "rarity": "Rare",
+   "image": "NightwaveTigrisAugmentMod.jpg",
+   "stats": ["If 5 pellets are headshots, increase reload speed by +120% for 3s."],
+   "url": "https://wiki.warframe.com/w/Combat_Reload",
+   "source": "WARFRAME Wiki Combat Reload and warframestat.us mods/Combat Reload, checked 2026-12-19; omitted from @wfcd/items 1.1276.73"
+  },
+  {
+   "name": "Eximus Advantage",
+   "type": "Primary Mod",
+   "compat": "Zylok",
+   "drain": 2,
+   "maxRank": 5,
+   "polarity": "madurai",
+   "rarity": "Rare",
+   "image": "NightwaveZylokAugmentMod.jpg",
+   "stats": ["Headshots on Eximus enemies increase Secondary Damage by +600% for 10 secs."],
+   "url": "https://wiki.warframe.com/w/Eximus_Advantage",
+   "source": "WARFRAME Wiki Eximus Advantage and warframestat.us mods/Eximus Advantage, checked 2026-12-19; omitted from @wfcd/items 1.1276.73"
+  },
+  {
+   "name": "Metamorphic Magazine",
+   "type": "Primary Mod",
+   "compat": "Gorgon",
+   "drain": 2,
+   "maxRank": 5,
+   "polarity": "naramon",
+   "rarity": "Rare",
+   "image": "NightwaveGorgonAugmentMod.jpg",
+   "stats": ["+90% Magazine Capacity", "+90% Ammo Maximum", "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."],
+   "url": "https://wiki.warframe.com/w/Metamorphic_Magazine",
+   "source": "WARFRAME Wiki Metamorphic Magazine and warframestat.us mods/Metamorphic Magazine, checked 2026-12-19; omitted from @wfcd/items 1.1276.73"
+  },
+  {
+   "name": "Range Advantage",
+   "type": "Primary Mod",
+   "compat": "Akjagara",
+   "drain": 4,
+   "maxRank": 5,
+   "polarity": "madurai",
+   "rarity": "Rare",
+   "image": "NightwaveAkjagaraAugmentMod.jpg",
+   "stats": ["+300% damage if no enemies are within 10m."],
+   "url": "https://wiki.warframe.com/w/Range_Advantage",
+   "source": "WARFRAME Wiki Range Advantage and warframestat.us mods/Range Advantage, checked 2026-12-19; omitted from @wfcd/items 1.1276.73"
   }
  ]
 }

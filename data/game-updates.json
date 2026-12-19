@@ -2,7 +2,7 @@
  "source": "https://www.warframe.com/en/patch-notes",
  "note": "Parsed from the official Warframe patch notes. TL;DR = DE section headings plus item counts; mentions = names from the calculator data found in the notes.",
  "parser": 2,
- "checkedAt": "2026-12-18T20:03:06.343Z",
+ "checkedAt": "2026-12-19T19:55:37.473Z",
  "releases": [
   {
    "slug": "45-0-5",
@@ -31,12 +31,22 @@
      "n": 1
     },
     {
+     "name": "Brysko",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
      "name": "Dagath",
      "kind": "Warframe",
      "n": 1
     },
     {
      "name": "Fang Prime",
+     "kind": "Weapon",
+     "n": 1
+    },
+    {
+     "name": "Rain & Shine",
      "kind": "Weapon",
      "n": 1
     }
@@ -177,8 +187,38 @@
    ],
    "mentions": [
     {
+     "name": "Point Attraction",
+     "kind": "Mod",
+     "n": 3
+    },
+    {
+     "name": "Crack Shot",
+     "kind": "Mod",
+     "n": 2
+    },
+    {
      "name": "Dagath",
      "kind": "Warframe",
+     "n": 2
+    },
+    {
+     "name": "Death Sender",
+     "kind": "Mod",
+     "n": 2
+    },
+    {
+     "name": "Exploitation",
+     "kind": "Mod",
+     "n": 2
+    },
+    {
+     "name": "Final Mercy",
+     "kind": "Mod",
+     "n": 2
+    },
+    {
+     "name": "Focus Fire",
+     "kind": "Mod",
      "n": 2
     },
     {
@@ -187,34 +227,39 @@
      "n": 2
     },
     {
+     "name": "Overkill",
+     "kind": "Mod",
+     "n": 2
+    },
+    {
      "name": "Saryn",
      "kind": "Warframe",
      "n": 2
     },
     {
-     "name": "Follie",
-     "kind": "Warframe",
-     "n": 1
+     "name": "Sensate Rounds",
+     "kind": "Mod",
+     "n": 2
     },
     {
-     "name": "Harrow",
-     "kind": "Warframe",
-     "n": 1
+     "name": "Sensate Shell",
+     "kind": "Mod",
+     "n": 2
     },
     {
-     "name": "Nekros",
-     "kind": "Warframe",
-     "n": 1
+     "name": "Sensate Shot",
+     "kind": "Mod",
+     "n": 2
     },
     {
-     "name": "Sevagoth",
-     "kind": "Warframe",
-     "n": 1
+     "name": "Sensate Strike",
+     "kind": "Mod",
+     "n": 2
     },
     {
-     "name": "Valkyr",
-     "kind": "Warframe",
-     "n": 1
+     "name": "Shotgun Chipflip",
+     "kind": "Arcane",
+     "n": 2
     }
    ],
    "parts": [
@@ -747,6 +792,11 @@
    ],
    "mentions": [
     {
+     "name": "Brysko",
+     "kind": "Warframe",
+     "n": 4
+    },
+    {
      "name": "Dagath",
      "kind": "Warframe",
      "n": 3
@@ -757,13 +807,13 @@
      "n": 3
     },
     {
-     "name": "Glaive",
-     "kind": "Weapon",
-     "n": 2
+     "name": "Shotgun Chipflip",
+     "kind": "Arcane",
+     "n": 3
     },
     {
-     "name": "Kullervo",
-     "kind": "Warframe",
+     "name": "Glaive",
+     "kind": "Weapon",
      "n": 2
     },
     {
@@ -802,23 +852,18 @@
      "n": 1
     },
     {
+     "name": "Kullervo",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
+     "name": "Kullervo Prime",
+     "kind": "Warframe",
+     "n": 1
+    },
+    {
      "name": "Nekros",
      "kind": "Warframe",
-     "n": 1
-    },
-    {
-     "name": "Nyx",
-     "kind": "Warframe",
-     "n": 1
-    },
-    {
-     "name": "Ruvox",
-     "kind": "Weapon",
-     "n": 1
-    },
-    {
-     "name": "Sobek",
-     "kind": "Weapon",
      "n": 1
     }
    ],

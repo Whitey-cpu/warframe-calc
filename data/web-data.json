@@ -1,14 +1,14 @@
 {
- "scrapedAt": "2026-12-07T22:58:52.929Z",
+ "scrapedAt": "2026-12-19T19:55:30.796Z",
  "build": {
-  "latestHotfix": "44.1.4",
+  "latestHotfix": "45.0.5",
   "latestUpdate": {
-   "number": "44.1.0",
-   "name": "Iceblade of Narin: The Icebind",
-   "date": "Oct 7, 2026"
+   "number": "45",
+   "name": "Tau",
+   "date": "Dec 9, 2026"
   },
   "source": "https://www.warframe.com/en/patch-notes",
-  "checkedAt": "2026-12-07T22:58:52.621Z"
+  "checkedAt": "2026-12-19T19:55:30.556Z"
  },
  "incarnon": {
   "weapons": [
@@ -459,7 +459,7 @@
      "Ballistica Prime"
     ],
     "source": "https://wiki.warframe.com/w/Ballistica_Incarnon_Genesis",
-    "lastEdited": "2026-09-29T21:51:46Z",
+    "lastEdited": "2026-12-08T12:47:57Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -568,12 +568,12 @@
         "name": "Critical Parallel",
         "text": [
          "Increase Base Critical Chance by +X.",
-         "Increase Base Critical Damage Multiplier by +Y."
+         "Increase Base Critical Damage Multiplier by 1.0x."
         ],
         "values": {
-         "Ballistica": "X = 15% Y = 1.0x",
-         "Rakta Ballistica": "X = 14% Y = 1.0x",
-         "Ballistica Prime": "X = 12% Y = 1.0x"
+         "Ballistica": "X = 15%",
+         "Rakta Ballistica": "X = 14%",
+         "Ballistica Prime": "X = 12%"
         },
         "notes": ""
        }
@@ -720,7 +720,7 @@
      "Boar Prime"
     ],
     "source": "https://wiki.warframe.com/w/Boar_Incarnon_Genesis",
-    "lastEdited": "2026-09-29T21:42:51Z",
+    "lastEdited": "2026-12-19T00:50:59Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -4833,7 +4833,7 @@
      "Ruvox"
     ],
     "source": "https://wiki.warframe.com/w/Ruvox",
-    "lastEdited": "2026-12-02T17:14:29Z",
+    "lastEdited": "2026-12-16T22:59:56Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -6451,6 +6451,7 @@
    "Corufell": "Heavy Scythe",
    "Corufell Prime": "Heavy Scythe",
    "Cronus": "Sword",
+   "Dabormu": "Tonfa",
    "Dakra Prime": "Sword",
    "Dark Dagger": "Dagger",
    "Dark Split-Sword (Dual Swords)": "Dual Swords",
@@ -6580,6 +6581,7 @@
    "Pupacyst": "Polearm",
    "Quassus": "Warfan",
    "Quassus Prime": "Warfan",
+   "Rain & Shine": "Fist",
    "Rakta Dark Dagger": "Dagger",
    "Reaper Prime": "Scythe",
    "Redeemer": "Gunblade",
@@ -6640,6 +6642,7 @@
    "Vericres": "Warfan",
    "Vinquibus (Melee)": "Bayonet",
    "Vitrica": "Heavy Blade",
+   "Vitrica Prime": "Heavy Blade",
    "Volnus": "Hammer",
    "Volnus Prime": "Hammer",
    "War": "Heavy Blade",
@@ -25591,11 +25594,11 @@
   "sources": [
    {
     "page": "https://wiki.warframe.com/w/Module:Stances/data",
-    "lastEdited": "2026-10-02T11:57:23Z"
+    "lastEdited": "2026-12-09T04:02:06Z"
    },
    {
     "page": "https://wiki.warframe.com/w/Module:Weapons/data/melee",
-    "lastEdited": "2026-12-02T16:56:20Z"
+    "lastEdited": "2026-12-15T14:45:50Z"
    }
   ]
  }
