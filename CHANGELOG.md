@@ -4,41 +4,52 @@ Newest first. The site shows the same list under "What's new". Game data refresh
 
 ## TL;DR
 
-- **v0.16.0**: Valence Fusion helper, Dual Coda Torxica valence + spore vulnerability, compact AI damage data.
-- **v0.15.1**: Quieter first view — collapsed mod browser, Weapon → Mods → Results path, thinner chrome.
-- **v0.15.0**: Rivens follow Hotfix 44.1.3, with a new crafting suite and a build importer that reads screenshots.
-- **v0.14.0**: The Windows app now updates itself.
-- **v0.13.1**: More accurate critical headshots, Heat damage and armor, with a Critical headshots setting on the Enemy tab.
+- **v0.17.0**: Promo codes page with currently active Warframe redeem codes, plus a game data refresh to Hotfix 45.0.5.
+- **v0.16.0**: Valence Fusion helper and Dual Coda support, Torxica spore vulnerability, tighter damage math notes, and compact AI damage data.
+- **v0.15.1**: Quieter first view: collapsed mod browser, Weapon → Mods → Results path, thinner chrome.
 
-## v0.16.0 (2026-10-29)
+## v0.17.0 (2026-12-19)
 
-**TL;DR:** Valence Fusion helper and Dual Coda support, Torxica spore vulnerability, and compact AI damage data.
+**TL;DR:** Promo codes page with currently active Warframe redeem codes, plus a game data refresh to Hotfix 45.0.5.
 
 ### Added
 
-- Valence Fusion helper on adversary weapons: plug in two percents and get the wiki result (`1.1 × max`, floor to 0.1%, ≥58% → 60%). Sources: [Valence Fusion](https://wiki.warframe.com/w/Valence_Fusion), [Kuva Weapons](https://wiki.warframe.com/w/Kuva_Weapons).
-- Dual Coda Torxica counts as an adversary weapon for Valence (name check now includes the Dual prefix).
-- Dual Coda Torxica Spore Damage Vulnerability (+50%, multiplicative with faction mods, double-dips status) under Conditional buffs. Source: [Dual Coda Torxica](https://wiki.warframe.com/w/Dual_Coda_Torxica).
-- Progenitor element table and safer Valence percent parsing (25–60 or 0.25–0.60).
-- Compact damage-calc views under `data/damage/` for agents (`formulas.json`, `constants.json`, slim/adversary weapons).
+- Codes page listing currently active Warframe promo codes, with reward, expiry when known, copy and official redeem links. Codes are case-insensitive and redeem at warframe.com/promocode or in the in-game Market.
+- Creator and community glyph codes sit in collapsed sections so the calculator stays uncluttered. Open Codes in the top bar.
 
 ### Changed
 
-- Valence UI shows the extra base damage on the current attack and links Fusion / Progenitor wiki pages.
+- Game data synced to @wfcd/items 1.1276.73, warframe-public-export-plus 0.6.14 and Hotfix 45.0.5.
+- Restored four Nightwave weapon augments that 1.1276.73 omitted: Combat Reload, Eximus Advantage, Metamorphic Magazine and Range Advantage.
+- Service worker cache bumped to wfcalc-v31.
+
+## v0.16.0 (2026-10-29)
+
+**TL;DR:** Valence Fusion helper and Dual Coda support, Torxica spore vulnerability, tighter damage math notes, and compact AI damage data.
+
+### Added
+
+- Valence Fusion helper on adversary weapons: plug in two percents and get the wiki result (1.1× max, floor to 0.1%, ≥58% → 60%).
+- Dual Coda Torxica counts as an adversary weapon for Valence (it was missed by the old name check).
+- Dual Coda Torxica Spore Damage Vulnerability (+50%, multiplicative with faction, double-dips status) under Conditional buffs.
+- Progenitor element table and Valence percent normalization (25–60 or 0.25–0.60).
+- Compact damage-calc data under data/damage/ for agents (formulas, constants, slim weapons).
+
+### Changed
+
+- Valence UI shows the extra base damage on the current attack and links the Fusion / Progenitor wiki pages.
 - Service worker cache bumped to wfcalc-v29.
 
 ## v0.15.1 (2026-10-29)
 
-**TL;DR:** The arsenal view shows less at once. Pick a weapon, open mods when you need them, then check results.
+**TL;DR:** Quieter first view: collapsed mod browser, Weapon → Mods → Results path, thinner chrome.
 
 ### Changed
 
-- Desktop mod browser stays closed until you press Browse mods or click an empty slot (same idea as the phone sheet). Your choice is remembered.
-- A short Weapon → Mods → Results path sits under the top bar and jumps to each step.
-- Secondary top-bar actions (background, layout, feedback, download, data line) sit under More.
-- Config undo / redo / clear sit under Edit; Ask Teshin stays visible.
-- Arsenal stat list is behind a disclosure so the combat headline can lead.
-- Incarnon evolutions stay collapsed until opened (auto-open if any perk is picked).
+- On desktop the mod browser stays closed until you press Browse mods or click an empty slot. The phone sheet is unchanged.
+- A short Weapon → Mods → Results path under the top bar jumps to each step.
+- Background, layout, feedback and download sit under More; config undo/redo/clear sit under Edit.
+- Arsenal stats and Incarnon evolutions stay collapsed so the combat headline and mod board can lead.
 - Service worker cache bumped to wfcalc-v28.
 
 ## v0.15.0 (2026-10-22)

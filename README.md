@@ -7,7 +7,7 @@ A personal Warframe damage calculator and build optimizer. Runs locally, no inst
 - **Desktop app:** run `dist/WarframeDamageCalc-Setup-0.2.0.exe` once to install. It adds Start menu and desktop shortcuts.
   The installer is unsigned, so Windows SmartScreen may say "Windows protected your PC": click **More info > Run anyway**.
   Use the **Update game data** button (top right) after a patch; downloaded data is stored in `%APPDATA%\Warframe Damage Calc`.
-- **Web version:** https://warframe.hardn.net (or double-click `index.html`). Same calculator.
+- **Web version:** https://warframe.hardn.net (or double-click `index.html`). Same calculator. Active promo codes are on `codes.html`.
 - **Interface:** arsenal-style layout with weapon, Warframe and arcane browsers, drag-and-drop mod cards and a filterable mod grid. Item images load from the warframestat.us CDN; without internet they fall back to text placeholders.
 - **CLI (needs Node 18+):**
   - `node cli.js calc examples/soma-prime-grineer.json`
@@ -67,7 +67,8 @@ Public sources only. Nothing is read from the game client or a player account.
 | Current game build label | [warframe.com patch notes](https://www.warframe.com/en/patch-notes) | weekly |
 | Game updates tab (patch notes, TL;DR, search) | [warframe.com patch notes](https://www.warframe.com/en/patch-notes), release dates from the WARFRAME Wiki when a page shows none (`scripts/scrape-patches.js`) | every 3 hours |
 | Events tab (events, Baro, resets, cycles, DE news) | [warframestat.us](https://docs.warframestat.us/) community API (reads DE's public world state) | live, when the tab opens |
-| Corrections where datasets lag | `data/overrides.json` (each entry names its official source; `set` for weapon fields, `attackSet` for one fire mode) | by hand |
+| Corrections where datasets lag | `data/overrides.json` (each entry names its official source; `set` for weapon fields, `attackSet` for one fire mode, `mods` to restore a dropped mod) | by hand |
+| Active promo codes | WARFRAME Wiki Promo Codes, official event pages and the pinned forum thread, stored in `data/codes.js` | by hand |
 
 - The app shows the game build, each source's version and fetch date ("Data sources and freshness" at the bottom),
   and a "Data note" on any weapon, enemy or frame where sources disagree or a value was corrected.

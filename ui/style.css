@@ -853,3 +853,36 @@ html[data-mode="beginner"] [data-adv] { display: none !important; }
 .imp-src { flex-wrap: wrap; align-items: center; }
 .imp-table select { max-width: 100%; }
 .imp-rank { width: 4em; }
+
+/* ---------- promo codes page ---------- */
+body.codes-page { min-height: 100vh; }
+.codes { max-width: 920px; margin: 0 auto; padding: 24px 16px 64px; }
+.codes h1 { font-size: 1.7rem; margin: 8px 0 8px; }
+.codes h2 { margin-top: 28px; }
+.codes .back { display: inline-block; margin-bottom: 8px; }
+.codes-note { margin: 16px 0 8px; }
+.code-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.code-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; min-width: 0; }
+.code-kicker { font-size: .7rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.code-value { margin: 4px 0 8px; }
+.code-value code, .code-row code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 1.05rem; color: var(--accent-2); overflow-wrap: anywhere; }
+.code-reward { margin: 0 0 8px; }
+.code-exp { display: inline-block; font-size: .8rem; color: var(--muted); }
+.code-exp.soon { color: var(--warn); font-weight: 600; }
+.code-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.codes-more { margin-top: 18px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 8px 14px 12px; }
+.codes-more > summary { font-size: .95rem; color: var(--text); font-weight: 600; }
+.codes-search { margin: 8px 0; }
+.codes-search input { width: 100%; }
+.code-list { display: grid; gap: 8px; }
+.code-row { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  padding: 8px 0; border-bottom: 1px solid var(--border); }
+.code-row:last-child { border-bottom: 0; }
+.code-row-main { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.codes-sources ul { padding-left: 18px; }
+.codes-foot { margin-top: 36px; }
+@media (max-width: 640px) {
+  .codes { padding: 16px 12px 48px; }
+  .code-grid { grid-template-columns: 1fr; }
+  .code-row { align-items: flex-start; }
+}

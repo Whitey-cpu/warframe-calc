@@ -5,6 +5,21 @@
  */
 window.WF_CHANGELOG = [
   {
+    version: '0.17.0', date: '2026-12-19',
+    tldr: 'Promo codes page with currently active Warframe redeem codes, plus a game data refresh to Hotfix 45.0.5.',
+    sections: [
+      { title: 'Added', items: [
+        'Codes page listing currently active Warframe promo codes, with reward, expiry when known, copy and official redeem links. Codes are case-insensitive and redeem at warframe.com/promocode or in the in-game Market.',
+        'Creator and community glyph codes sit in collapsed sections so the calculator stays uncluttered. Open Codes in the top bar.'
+      ] },
+      { title: 'Changed', items: [
+        'Game data synced to @wfcd/items 1.1276.73, warframe-public-export-plus 0.6.14 and Hotfix 45.0.5.',
+        'Restored four Nightwave weapon augments that 1.1276.73 omitted: Combat Reload, Eximus Advantage, Metamorphic Magazine and Range Advantage.',
+        'Service worker cache bumped to wfcalc-v31.'
+      ] }
+    ]
+  },
+  {
     version: '0.16.0', date: '2026-10-29',
     tldr: 'Valence Fusion helper and Dual Coda support, Torxica spore vulnerability, tighter damage math notes, and compact AI damage data.',
     sections: [
