@@ -2,7 +2,7 @@
  "source": "https://www.warframe.com/en/patch-notes",
  "note": "Parsed from the official Warframe patch notes. TL;DR = DE section headings plus item counts; mentions = names from the calculator data found in the notes.",
  "parser": 2,
- "checkedAt": "2026-12-19T19:55:37.473Z",
+ "checkedAt": "2026-12-22T02:52:05.753Z",
  "releases": [
   {
    "slug": "45-0-5",
@@ -64,9 +64,29 @@
          "d": 1
         },
         "The Plat Flip Emote animation now loops endlessly due to player request!",
-        "Added the ability to set the Visual Effects Intensity slider to zero.",
+        "Added the ability to set the Visual Effects Intensity slider to zero (the slider will say 10, but it acts as 0).",
         {
          "t": "This should allow players affected by the lightning VFX in Fornax to remove their effects entirely.",
+         "d": 1
+        },
+        {
+         "t": "More clarification on how this affects Tau specifically:",
+         "d": 1
+        },
+        {
+         "t": "Skybox light flashing is not affected by the slider, so the red flashing lights in select parts of the Quest persist. This may still be disruptive to gameplay. Example - after the Twin Boss fight there is still flashing lights",
+         "d": 2
+        },
+        {
+         "t": "The red flashing lights in playable areas that are not from the skybox are completely gone with the slider set to 0. Example - black rain and lightning have no flash in regular gameplay anymore",
+         "d": 2
+        },
+        {
+         "t": "If you are concerned about the remaining flashing, support should be able to skip you from a problematic Quest stage to the next stage in order to progress if you send in a ticket",
+         "d": 2
+        },
+        {
+         "t": "This is a placeholder fix for PC players only (as it required code) until we can assess alternatives to address photosensitivity concerns in 2027.",
          "d": 1
         }
        ]
