@@ -168,7 +168,7 @@
    "image": "NightwaveTigrisAugmentMod.jpg",
    "stats": ["If 5 pellets are headshots, increase reload speed by +120% for 3s."],
    "url": "https://wiki.warframe.com/w/Combat_Reload",
-   "source": "WARFRAME Wiki Combat Reload and warframestat.us mods/Combat Reload, checked 2026-12-19; omitted from @wfcd/items 1.1276.73"
+   "source": "WARFRAME Wiki Combat Reload and warframestat.us mods/Combat Reload, checked 2026-12-19; omitted from @wfcd/items 1.1276.74"
   },
   {
    "name": "Eximus Advantage",
@@ -181,7 +181,7 @@
    "image": "NightwaveZylokAugmentMod.jpg",
    "stats": ["Headshots on Eximus enemies increase Secondary Damage by +600% for 10 secs."],
    "url": "https://wiki.warframe.com/w/Eximus_Advantage",
-   "source": "WARFRAME Wiki Eximus Advantage and warframestat.us mods/Eximus Advantage, checked 2026-12-19; omitted from @wfcd/items 1.1276.73"
+   "source": "WARFRAME Wiki Eximus Advantage and warframestat.us mods/Eximus Advantage, checked 2026-12-19; omitted from @wfcd/items 1.1276.74"
   },
   {
    "name": "Metamorphic Magazine",
@@ -194,7 +194,7 @@
    "image": "NightwaveGorgonAugmentMod.jpg",
    "stats": ["+90% Magazine Capacity", "+90% Ammo Maximum", "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."],
    "url": "https://wiki.warframe.com/w/Metamorphic_Magazine",
-   "source": "WARFRAME Wiki Metamorphic Magazine and warframestat.us mods/Metamorphic Magazine, checked 2026-12-19; omitted from @wfcd/items 1.1276.73"
+   "source": "WARFRAME Wiki Metamorphic Magazine and warframestat.us mods/Metamorphic Magazine, checked 2026-12-19; omitted from @wfcd/items 1.1276.74"
   },
   {
    "name": "Range Advantage",
@@ -207,7 +207,7 @@
    "image": "NightwaveAkjagaraAugmentMod.jpg",
    "stats": ["+300% damage if no enemies are within 10m."],
    "url": "https://wiki.warframe.com/w/Range_Advantage",
-   "source": "WARFRAME Wiki Range Advantage and warframestat.us mods/Range Advantage, checked 2026-12-19; omitted from @wfcd/items 1.1276.73"
+   "source": "WARFRAME Wiki Range Advantage and warframestat.us mods/Range Advantage, checked 2026-12-19; omitted from @wfcd/items 1.1276.74"
   }
  ]
 }
