@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-21T19:09:01.952Z",
+ "scrapedAt": "2026-12-28T20:07:46.819Z",
  "build": {
   "latestHotfix": "45.0.5",
   "latestUpdate": {
@@ -8,7 +8,7 @@
    "date": "Dec 9, 2026"
   },
   "source": "https://www.warframe.com/en/patch-notes",
-  "checkedAt": "2026-12-21T19:09:01.639Z"
+  "checkedAt": "2026-12-28T20:07:46.473Z"
  },
  "incarnon": {
   "weapons": [
@@ -2097,7 +2097,7 @@
      "Dual Toxocyst"
     ],
     "source": "https://wiki.warframe.com/w/Dual_Toxocyst_Incarnon_Genesis",
-    "lastEdited": "2026-09-29T21:52:51Z",
+    "lastEdited": "2026-12-27T14:11:15Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -2108,7 +2108,7 @@
          "Gain an Auto Fire mode and Ricochet."
         ],
         "values": {},
-        "notes": "Incarnon Form becomes fully automatic with higher Critical Chance, Critical Multiplier, Status Chance, Fire Rate, significantly less Recoil, and shots now ricochet to 1 nearby enemy per shot within 5 meters of the main target. | The ricochet is capable of headshotting and triggering Dual Toxocyst's Frenzy buff. | Additional pellets generated via Multishot can ricochet into different targets. | Ricochet rounds are affected by Galvanized Shot and the base damage values of both Evolution II perks. | By using Punch Through every enemy hit with the main shot along the punch through line creates ric"
+        "notes": "Incarnon Form becomes fully automatic, with higher Critical Chance, Critical Multiplier, Status Chance, and Fire Rate, as well as significantly less Recoil. Shots also now Ricochet to 1 nearby enemy within 5 meters of the target. | The ricochet is capable of headshotting, triggering Dual Toxocyst's Frenzy buff and mods like Galvanized Crosshairs. | Additional pellets generated via Multishot can ricochet into different targets. | Ricochet rounds are affected by Galvanized Shot and the base damage bonuses of both Evolution II perks. | When modded for Punch Through, every enemy hit by the main sh"
        }
       ],
       "challengeAfter": "colspan=\"2\" |Complete a solo mission with this weapon equipped"
@@ -2122,7 +2122,7 @@
          "+33% Direct Damage per Status Type affecting the target."
         ],
         "values": {},
-        "notes": "Damage per Status Type bonus has an unlisted requirement of \"With Energy Max ≥ 200.\""
+        "notes": "Damage per Status Type bonus has an unlisted requirement of \"With Energy Max ≥ 200.\" | Like all additive Damage per Status Type effects, this bonus does not apply to the 60 bonus damage provided by this evolution, making the bonus about 45% less effective than it should be."
        },
        {
         "name": "Fevered Frenzy",
@@ -2353,7 +2353,7 @@
      "Furax Wraith"
     ],
     "source": "https://wiki.warframe.com/w/Furax_Incarnon_Genesis",
-    "lastEdited": "2026-10-04T15:58:48Z",
+    "lastEdited": "2026-12-23T08:58:21Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -3202,7 +3202,7 @@
      "Laetum"
     ],
     "source": "https://wiki.warframe.com/w/Laetum",
-    "lastEdited": "2026-11-29T17:41:56Z",
+    "lastEdited": "2026-12-25T22:15:45Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -5446,7 +5446,7 @@
      "Strun Prime"
     ],
     "source": "https://wiki.warframe.com/w/Strun_Incarnon_Genesis",
-    "lastEdited": "2026-09-29T21:47:45Z",
+    "lastEdited": "2026-12-24T01:37:38Z",
     "tiers": {
      "EVO1": {
       "perks": [
@@ -5508,10 +5508,10 @@
        {
         "name": "Galvanic Reload",
         "text": [
-         "On hitting a target affected by an Electricity status, 40% chance to restore 1 round in the magazine from ammo pool."
+         "On hitting a target affected with Electricity status, 40% chance to restore 1 round into magazine from ammo pool."
         ],
         "values": {},
-        "notes": "The status effect may originate from any source. | The bonus can only apply once per enemy hit. | The bonus does not affect the Incarnon form."
+        "notes": "The status effect may originate from any source. | More stacks of Electricity on the target make no difference. | The bonus can only apply once per enemy hit per shot. | The bonus does not affect the Incarnon form."
        },
        {
         "name": "Swift Deliverance",
@@ -25598,7 +25598,7 @@
    },
    {
     "page": "https://wiki.warframe.com/w/Module:Weapons/data/melee",
-    "lastEdited": "2026-12-15T14:45:50Z"
+    "lastEdited": "2026-12-27T12:09:20Z"
    }
   ]
  }
