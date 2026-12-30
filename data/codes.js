@@ -1,12 +1,12 @@
 /*
- * Currently active Warframe promo codes, checked 2026-12-19.
+ * Currently active Warframe promo codes, checked 2026-12-29.
  * Sources: WARFRAME Wiki Promo_Codes (edited 2026-12-19), Glyph page, official Tau events,
  * official Pride 2026 news, and the pinned forum thread
  * https://forums.warframe.com/topic/992008-free-promocodes-and-content-creator-glyphs/
  * Codes are case-insensitive. Do not add a code that is not on those lists.
  */
 window.WF_CODES = {
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-29",
   "sources": [
     {
       "name": "WARFRAME Wiki Promo Codes",
@@ -16,7 +16,7 @@ window.WF_CODES = {
     {
       "name": "WARFRAME Wiki Glyph",
       "url": "https://wiki.warframe.com/w/Glyph",
-      "edited": "2026-12-17"
+      "edited": "2026-12-27"
     },
     {
       "name": "Official Tau events",
