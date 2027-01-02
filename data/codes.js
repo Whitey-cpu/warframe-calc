@@ -1,12 +1,13 @@
 /*
- * Currently active Warframe promo codes, checked 2026-12-19.
+ * Currently active Warframe promo codes, checked 2027-01-01.
  * Sources: WARFRAME Wiki Promo_Codes (edited 2026-12-19), Glyph page, official Tau events,
  * official Pride 2026 news, and the pinned forum thread
  * https://forums.warframe.com/topic/992008-free-promocodes-and-content-creator-glyphs/
  * Codes are case-insensitive. Do not add a code that is not on those lists.
+ * KULLERVO-PRIME was removed after its official redeem window closed on Dec 31, 2026 at 11:59 p.m. ET.
  */
 window.WF_CODES = {
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2027-01-01",
   "sources": [
     {
       "name": "WARFRAME Wiki Promo Codes",
@@ -16,7 +17,7 @@ window.WF_CODES = {
     {
       "name": "WARFRAME Wiki Glyph",
       "url": "https://wiki.warframe.com/w/Glyph",
-      "edited": "2026-12-17"
+      "edited": "2026-12-31"
     },
     {
       "name": "Official Tau events",
@@ -36,13 +37,6 @@ window.WF_CODES = {
     }
   ],
   "featured": [
-    {
-      "code": "KULLERVO-PRIME",
-      "reward": "Brothers In Arms Prime Display and Kullervo's Hold Captura Scene",
-      "expires": "2026-12-31",
-      "expiresNote": "Redeem until December 31, 2026",
-      "source": "https://www.warframe.com/en/tau/events"
-    },
     {
       "code": "PRIDE2026",
       "reward": "Pride Lotus Symbol Glyph, Pride Frame Display, and Pride Mesa Prime and Kaithe Display",
